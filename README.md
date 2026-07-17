@@ -662,8 +662,5 @@ app/
 ```
 
 <p align="center">
-  <b>Developed by Labib Al Mubarok </b>
+  <b>develop</b>
 </p>
----
-
-
